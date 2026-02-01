@@ -1,0 +1,39 @@
+[
+    {
+        "pieceName": "Forehead",
+        "spriteName": "Frente_sprite_1",
+        "posX": 200,
+        "posY": 30
+    },
+    {
+        "pieceName": "Left Eye",
+        "spriteName": "OjoIzquierdo_sprite_1",
+        "posX": 160,
+        "posY": 100
+    },
+    {
+        "pieceName": "Right Eye",
+        "spriteName": "OjoDerecho_sprite_1",
+        "posX": 240,
+        "posY": 100
+    },
+    {
+        "pieceName": "Nose",
+        "spriteName": "Nariz_sprite_1",
+        "posX": 200,
+        "posY": 190
+    },
+    {
+        "pieceName": "Mouth",
+        "spriteName": "Boca_sprite_1",
+        "posX": 200,
+        "posY": 190
+    }
+    ,
+    {
+        "pieceName": "Chin",
+        "spriteName": "Barbilla_sprite_1",
+        "posX": 200,
+        "posY": 200
+    }
+]
